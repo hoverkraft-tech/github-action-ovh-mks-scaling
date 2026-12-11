@@ -37,7 +37,7 @@ Requires a GitHub Actions runner with Node.js 24 support (version 2.327.1 or new
 ## Usage
 
 ```yaml
-- uses: hoverkraft-tech/github-action-ovh-mks-scaling@c362c84e7b622bd78b6d6b36a0e5dc0c69ad8a46 # 2.1.2
+- uses: hoverkraft-tech/github-action-ovh-mks-scaling@b1481f19725440d1b035c1ed5ca82c81d3a42fee # 2.1.3
   with:
     # The OVH endpoint to use.
     # See the [available endpoints](https://github.com/ovh/node-ovh/blob/master/lib/endpoints.js) list.
